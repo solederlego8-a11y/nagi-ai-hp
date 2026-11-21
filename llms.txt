@@ -1,0 +1,19 @@
+# 凪AI｜Claude Code 法人導入支援
+
+> 凪AIは、エンジニア出身チームによるClaude Code法人導入支援サービスです。研修・伴走コンサルティング・業務エージェント開発・ガバナンス設計まで、現場に定着する自動化を支援します。運営：フォローズ。最終更新日：2026-11-21。
+
+## 主要ページ
+
+- [トップ](https://solederlego8-a11y.github.io/nagi-ai-hp/)
+- [サービス](https://solederlego8-a11y.github.io/nagi-ai-hp/service.html)
+- [会社概要](https://solederlego8-a11y.github.io/nagi-ai-hp/company.html)
+- [お問い合わせ](https://solederlego8-a11y.github.io/nagi-ai-hp/contact.html)
+- [ブログ](https://solederlego8-a11y.github.io/nagi-ai-hp/blog/index.html)
+
+## ブログ（代表記事）
+
+- [Claude Code導入の効果測定ダッシュボード](https://solederlego8-a11y.github.io/nagi-ai-hp/blog/posts/2026-11-10-claude-code-dounyu-koka-sokutei-dashboard.html)
+- [Claude Codeの権限（Permissions）の許可ルール](https://solederlego8-a11y.github.io/nagi-ai-hp/blog/posts/2026-11-12-claude-code-permissions-kyoka-rule.html)
+- [MCPサーバーの社内スコープ設計](https://solederlego8-a11y.github.io/nagi-ai-hp/blog/posts/2026-11-13-claude-code-mcp-server-shanai-scope.html)
+- [AIガバナンスのチェックリスト](https://solederlego8-a11y.github.io/nagi-ai-hp/blog/posts/2026-07-18-ai-governance-checklist.html)
+- [Claude Code導入時のROIの測り方](https://solederlego8-a11y.github.io/nagi-ai-hp/blog/posts/2026-07-05-roi-how-to-measure.html)
