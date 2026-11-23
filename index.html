@@ -53,6 +53,26 @@ gtag('config', 'G-DFRJWXV6KL', { anonymize_ip: true });
 <script>
 if(typeof gtag==='function'){document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a||a.hasAttribute('data-cv-tracked'))return;var h=a.href||'';var has=function(s){return h.indexOf(s)>-1;};var asp=has('a8.net')?'a8':(has('rakuten.co.jp')||has('r10.to'))?'rakuten':(has('amazon.co.jp')||has('amzn.'))?'amazon':'';if(asp){gtag('event','affiliate_click',{asp:asp,link_url:h,link_text:(a.innerText||'').trim().slice(0,80),page_path:location.pathname});}else if(has('buy.stripe.com')){gtag('event','begin_checkout',{link_url:h,page_path:location.pathname});}},true);document.addEventListener('submit',function(e){var f=e.target;gtag('event','generate_lead',{form_id:f.id||f.getAttribute('data-subject')||f.action||'',page_path:location.pathname});},true);}
 </script>
+
+<style id="b3-pattern">
+:root{--b3-navy:#0B2A4A;--b3-blue:#0F4C81;--b3-ink:#1B2735;--b3-line:#D8E2EC;--b3-bg:#F4F8FB}
+h1{font-size:clamp(1.65rem,4.2vw,2.55rem);letter-spacing:.01em}
+h2{font-size:clamp(1.22rem,2.8vw,1.55rem)}
+.b3-band{max-width:1120px;margin:20px auto;padding:0 16px}
+.b3-band-in{display:flex;flex-wrap:wrap;gap:0;background:#fff;border:1px solid var(--b3-line);border-top:3px solid var(--b3-navy);border-radius:8px;overflow:hidden}
+.b3-band-item{flex:1 1 140px;padding:14px 16px;text-align:center}
+.b3-band-item+.b3-band-item{border-left:1px solid var(--b3-line)}
+.b3-band-item b{display:block;font-size:clamp(1.3rem,3vw,1.7rem);color:var(--b3-navy);line-height:1.2;font-weight:700}
+.b3-band-item span{display:block;margin-top:4px;font-size:.8rem;color:#44586E;line-height:1.4}
+@media (prefers-reduced-motion: no-preference){
+  html.b3js .b3-fade{opacity:0;transform:translateY(10px);transition:opacity .6s ease,transform .6s ease}
+  html.b3js .b3-fade.b3-in{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion: reduce){
+  .b3-fade{opacity:1!important;transform:none!important}
+}
+:focus-visible{outline:2px solid var(--b3-blue);outline-offset:2px}
+</style>
 </head>
 <body>
 
@@ -90,6 +110,8 @@ if(typeof gtag==='function'){document.addEventListener('click',function(e){var a
     </div>
 </div>
 </section>
+<div class="b3-band"><div class="b3-band-in"><div class="b3-band-item"><b>4領域</b><span>研修・伴走・開発・ガバナンス</span></div><div class="b3-band-item"><b>BtoB専門</b><span>Claude Code法人導入支援</span></div><div class="b3-band-item"><b>現場定着</b><span>併走の範囲</span></div><div class="b3-band-item"><b>無料相談</b><span>最初のステップ</span></div></div></div>
+
 
 <section id="issues">
   <div class="container">
@@ -287,5 +309,17 @@ if(typeof gtag==='function'){document.addEventListener('click',function(e){var a
 </footer>
 
 <script src="assets/js/main.js"></script>
+
+<script>
+(function(){document.documentElement.classList.add('b3js');
+var targets=document.querySelectorAll('section, main>div, .b3-band');
+var els=[];targets.forEach(function(e){if(!e.classList.contains('b3-fade')){e.classList.add('b3-fade');els.push(e);}});
+function show(e){e.classList.add('b3-in');}
+if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(show);return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){show(en.target);io.unobserve(en.target);}});},{threshold:.05});
+els.forEach(function(e){io.observe(e);});
+setTimeout(function(){els.forEach(show);},2500);
+})();
+</script>
 </body>
 </html>
